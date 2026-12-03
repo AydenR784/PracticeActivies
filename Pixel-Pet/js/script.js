@@ -34,7 +34,7 @@ function feedPet() {
 function playPet() {
     happiness = keepInRange(happiness + 10);
     hunger = keepInRange(hunger + 5);
-    petFace.textContent = "(✧ω✧)";
+    petFace.textContent = "(✔ω✔)";
     petMessage.textContent = "Evan St. John likes to play with you!";
     updatePet();
 }
@@ -42,7 +42,7 @@ function playPet() {
 // GIVE YOUR PET LOVE
 function lovePet() {
     happiness = keepInRange(happiness + 10);
-    petFace.textContent = "(♥ω♥)";
+    petFace.textContent = "(★ω★)";
     petMessage.textContent = "Evan St. John loves you!";
     updatePet();
 }
