@@ -1,39 +1,78 @@
 body {
-/* Add a background color */
-/* Choose a font */
-/* Center the game on the page */
+    margin: 0;
+    padding: 24px 16px;
+    background-color: #f4e9d8;
+    color: #333;
+    font-family: Arial, sans-serif;
+    text-align: center;
 }
+
 header {
-/* Center the heading */
+    margin-bottom: 20px;
 }
+
 .pet-container {
-/* Add a background color */
-/* Add padding */
-/* Set a width */
-/* Round the corners */
+    box-sizing: border-box;
+    width: 340px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
 }
+
 .pet-screen {
-/* Add a background color */
-/* Add padding */
-/* Center the content */
+    padding: 20px;
+    background-color: #d9f0e2;
+    border: 2px solid #8bb99c;
+    border-radius: 8px;
 }
+
 #petFace {
-/* Increase the font size */
-/* Add spacing */
+    margin: 12px 0;
+    font-size: 48px;
 }
+
 .stats {
-/* Add spacing */
+    margin: 20px 0;
+    text-align: left;
 }
+
+.stat {
+    margin-bottom: 12px;
+}
+
+.stat p {
+    margin: 0 0 4px;
+}
+
+progress {
+    width: 100%;
+    height: 16px;
+    accent-color: #63a879;
+}
+
+#hungerMeter {
+    accent-color: #e5a944;
+}
+
 .buttons {
-/* Center the buttons */
-/* Add spacing between buttons */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
 }
+
 button {
-/* Add padding */
-/* Remove or style the border */
-/* Round the corners */
-/* Change the cursor */
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #f3c969;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
 }
+
 button:hover {
-/* Change the button appearance on hover */
+    background-color: #e8b94d;
 }

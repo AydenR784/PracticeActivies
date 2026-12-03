@@ -1,46 +1,50 @@
 // PET STATS
 let hunger = 50;
 let happiness = 50;
+
 // PET ELEMENTS
 const petFace = document.getElementById("petFace");
 const petMessage = document.getElementById("petMessage");
 const hungerDisplay = document.getElementById("hunger");
 const happinessDisplay = document.getElementById("happiness");
+const hungerMeter = document.getElementById("hungerMeter");
+const happinessMeter = document.getElementById("happinessMeter");
 
 // UPDATE THE GAME DISPLAY
-
 function updatePet() {
-hungerDisplay.textContent = hunger;
-happinessDisplay.textContent = happiness;
+    hungerDisplay.textContent = hunger;
+    happinessDisplay.textContent = happiness;
+    hungerMeter.value = hunger;
+    happinessMeter.value = happiness;
+}
+
+function keepInRange(value) {
+    return Math.max(0, Math.min(100, value));
 }
 
 // FEED YOUR PET
 function feedPet() {
-// Decrease hunger by 10
-// Change the pet's face to:
-// (ᴖᴥᴖ)
-// Display a feeding message
-// Update the game display
+    hunger = keepInRange(hunger - 10);
+    petFace.textContent = "(ᴖᴥᴖ)";
+    petMessage.textContent = "Mochi has been fed. Thank you!";
+    updatePet();
 }
 
 // PLAY WITH YOUR PET
 function playPet() {
-// Increase happiness by 10
-// Increase hunger by 5
-// Change the pet's face to:
-// (✧ω✧)
-// Display a playing message
-// Update the game display
-
+    happiness = keepInRange(happiness + 10);
+    hunger = keepInRange(hunger + 5);
+    petFace.textContent = "(✧ω✧)";
+    petMessage.textContent = "Mochi had fun playing with you!";
+    updatePet();
 }
 
 // GIVE YOUR PET LOVE
 function lovePet() {
-// Increase happiness by 10
-// Change the pet's face to:
-// (♥ω♥)
-// Display a message
-// Update the game display
+    happiness = keepInRange(happiness + 10);
+    petFace.textContent = "(♥ω♥)";
+    petMessage.textContent = "Mochi feels loved!";
+    updatePet();
 }
 
 // CONNECT BUTTONS TO FUNCTIONS

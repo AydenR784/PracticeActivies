@@ -2,8 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,
-initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pixel Pet</title>
 
     <link rel="stylesheet" href="css/style.css">
@@ -24,18 +23,21 @@ initial-scale=1.0">
                 (ᴖᴥᴖ)
             </div>
 
-            <p id="petMessage">
+            <p id="petMessage" aria-live="polite">
                 Hello! Let's play!
             </p>
 
         </div>
 
         <section class="stats">
-
-            <p>Hunger: <span id="hunger">50</span></p>
-
-            <p>Happiness: <span id="happiness">50</span></p>
-
+            <div class="stat">
+                <p><label for="hungerMeter">Hunger</label>: <span id="hunger">50</span>/100</p>
+                <progress id="hungerMeter" max="100" value="50">50%</progress>
+            </div>
+            <div class="stat">
+                <p><label for="happinessMeter">Happiness</label>: <span id="happiness">50</span>/100</p>
+                <progress id="happinessMeter" max="100" value="50">50%</progress>
+            </div>
         </section>
         
         <section class="buttons">
