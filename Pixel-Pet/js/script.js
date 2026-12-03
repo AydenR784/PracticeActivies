@@ -26,7 +26,7 @@ function keepInRange(value) {
 function feedPet() {
     hunger = keepInRange(hunger - 10);
     petFace.textContent = "(ᴖᴥᴖ)";
-    petMessage.textContent = "Mochi has been fed. Thank you!";
+    petMessage.textContent = "Evan St. John has been fed. He's so fat";
     updatePet();
 }
 
@@ -35,7 +35,7 @@ function playPet() {
     happiness = keepInRange(happiness + 10);
     hunger = keepInRange(hunger + 5);
     petFace.textContent = "(✧ω✧)";
-    petMessage.textContent = "Mochi had fun playing with you!";
+    petMessage.textContent = "Evan St. John likes to play with you!";
     updatePet();
 }
 
@@ -43,7 +43,7 @@ function playPet() {
 function lovePet() {
     happiness = keepInRange(happiness + 10);
     petFace.textContent = "(♥ω♥)";
-    petMessage.textContent = "Mochi feels loved!";
+    petMessage.textContent = "Evan St. John loves you!";
     updatePet();
 }
 

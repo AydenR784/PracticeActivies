@@ -1,78 +1,34 @@
 body {
-    margin: 0;
-    padding: 24px 16px;
     background-color: #f4e9d8;
-    color: #333;
     font-family: Arial, sans-serif;
     text-align: center;
 }
 
-header {
-    margin-bottom: 20px;
-}
-
 .pet-container {
-    box-sizing: border-box;
-    width: 340px;
-    max-width: 100%;
+    max-width: 320px;
     margin: 0 auto;
     padding: 20px;
     background-color: #fff;
-    border-radius: 12px;
+    border-radius: 10px;
 }
 
 .pet-screen {
     padding: 20px;
     background-color: #d9f0e2;
-    border: 2px solid #8bb99c;
-    border-radius: 8px;
 }
 
 #petFace {
-    margin: 12px 0;
-    font-size: 48px;
-}
-
-.stats {
-    margin: 20px 0;
-    text-align: left;
-}
-
-.stat {
-    margin-bottom: 12px;
-}
-
-.stat p {
-    margin: 0 0 4px;
+    font-size: 40px;
 }
 
 progress {
     width: 100%;
-    height: 16px;
-    accent-color: #63a879;
-}
-
-#hungerMeter {
-    accent-color: #e5a944;
-}
-
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
 }
 
 button {
-    padding: 10px 12px;
-    border: 0;
-    border-radius: 6px;
+    margin: 4px;
+    padding: 10px;
     background-color: #f3c969;
-    color: #333;
-    font-size: 14px;
+    border: none;
     cursor: pointer;
-}
-
-button:hover {
-    background-color: #e8b94d;
 }

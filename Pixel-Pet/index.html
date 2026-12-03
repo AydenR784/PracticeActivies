@@ -12,49 +12,32 @@
 
     <header>
         <h1>Pixel Pet</h1>
-        <p>Take care of your virtual pet!</p>
+        <p>Take care of your own Evan St. John!</p>
     </header>
 
     <main>
         <section class="pet-container">
-            <h2 id="petName">Mochi</h2>
+            <h2 id="petName">The Evan St. John Pet</h2>
             <div class="pet-screen">
-            <div id="petFace">
-                (ᴖᴥᴖ)
+                <div id="petFace">(ᴖᴥᴖ)</div>
+                <p id="petMessage" aria-live="polite">Hello! My Name is Evan!</p>
             </div>
 
-            <p id="petMessage" aria-live="polite">
-                Hello! Let's play!
-            </p>
-
-        </div>
-
-        <section class="stats">
-            <div class="stat">
-                <p><label for="hungerMeter">Hunger</label>: <span id="hunger">50</span>/100</p>
+            <section class="stats">
+                <p>Hunger: <span id="hunger">50</span>/100</p>
                 <progress id="hungerMeter" max="100" value="50">50%</progress>
-            </div>
-            <div class="stat">
-                <p><label for="happinessMeter">Happiness</label>: <span id="happiness">50</span>/100</p>
+                <p>Happiness: <span id="happiness">50</span>/100</p>
                 <progress id="happinessMeter" max="100" value="50">50%</progress>
-            </div>
+            </section>
+
+            <section class="buttons">
+                <button id="feedBtn">🍎 FEED</button>
+                <button id="playBtn">🎮 PLAY</button>
+                <button id="loveBtn">💗 LOVE</button>
+            </section>
         </section>
-        
-        <section class="buttons">
-            
-            <button id="feedBtn">🍎 FEED</button>
-            
-            <button id="playBtn">🎮 PLAY</button>
-            
-            <button id="loveBtn">💗 LOVE</button>
-        
-        </section>
-    
-    </section>
+    </main>
 
-</main>
-
-<script src="js/script.js"></script>
-
+    <script src="js/script.js"></script>
 </body>
 </html>
